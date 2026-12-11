@@ -1,227 +1,137 @@
 
 <div align="center">
 
-<!-- ═══════════════ ANIMATED HERO ═══════════════ -->
+<svg width="100%" viewBox="0 0 900 330"
+     xmlns="http://www.w3.org/2000/svg">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,30:082F49,65:0369A1,100:00D4FF&text=VOXXY&fontSize=100&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20THE%20DIGITAL%20FUTURE&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="VOXXY header"/>
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#082F49"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity=".04"/>
+    </linearGradient>
+
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="50%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="330" rx="25" fill="url(#ocean)"/>
+
+  <!-- Floating glass panel -->
+  <rect x="110" y="42" width="680" height="215"
+        rx="30" fill="url(#glass)"
+        stroke="#BAF5FF" stroke-opacity=".45">
+
+    <animate attributeName="y"
+             values="42;34;42"
+             dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Glass reflection -->
+  <path d="M145 65 Q450 35 755 65"
+        fill="none" stroke="#FFFFFF"
+        stroke-opacity=".5" stroke-width="2">
+    <animate attributeName="opacity"
+             values=".2;.8;.2"
+             dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Floating bubbles -->
+  <g fill="none" stroke="#A5F3FC" stroke-width="2">
+
+    <circle cx="180" cy="220" r="5">
+      <animate attributeName="cy" values="220;80;220"
+               dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0"
+               dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="720" cy="220" r="8">
+      <animate attributeName="cy" values="220;100;220"
+               dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.8;0"
+               dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="650" cy="190" r="4">
+      <animate attributeName="cy" values="190;70;190"
+               dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0"
+               dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Water waves -->
+  <g fill="none" stroke="url(#water)"
+     stroke-width="3" filter="url(#glow)">
+
+    <path d="M0 270 Q110 235 220 270 T440 270 T660 270 T900 270">
+      <animate attributeName="d"
+        values="M0 270 Q110 235 220 270 T440 270 T660 270 T900 270;
+                M0 270 Q110 300 220 270 T440 270 T660 270 T900 270;
+                M0 270 Q110 235 220 270 T440 270 T660 270 T900 270"
+        dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <path d="M0 290 Q110 260 220 290 T440 290 T660 290 T900 290">
+      <animate attributeName="d"
+        values="M0 290 Q110 260 220 290 T440 290 T660 290 T900 290;
+                M0 290 Q110 315 220 290 T440 290 T660 290 T900 290;
+                M0 290 Q110 260 220 290 T440 290 T660 290 T900 290"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Main title -->
+  <text x="450" y="155"
+        text-anchor="middle"
+        fill="#FFFFFF"
+        font-family="monospace"
+        font-size="76"
+        font-weight="bold"
+        filter="url(#glow)">
+    VOXXY
+  </text>
+
+  <!-- Subtitle -->
+  <text x="450" y="190"
+        text-anchor="middle"
+        fill="#A5F3FC"
+        font-family="monospace"
+        font-size="15"
+        letter-spacing="4">
+    LIQUID GLASS EXPERIENCE
+  </text>
+
+  <text x="450" y="225"
+        text-anchor="middle"
+        fill="#FFFFFF"
+        font-family="monospace"
+        font-size="12"
+        letter-spacing="3">
+    BUILD · CREATE · INNOVATE
+  </text>
+
+</svg>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=750&height=60&lines=HELLO%2C+I'M+VOXXY;WEB+DEVELOPER+%7C+AI+ENTHUSIAST;BUILDING+INTELLIGENT+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY;LEARN.+BUILD.+INNOVATE." alt="Animated introduction"/>
-
-<br/><br/>
-
-<img src="./voxxy-logo.png" width="160" alt="VOXXY logo"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING-00D4FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/MINDSET-INNOVATION-00D4FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-00D4FF?style=for-the-badge&labelColor=020617"/>
-
-<br/><br/>
-
-<a href="https://github.com/voxx7codehub-oss">
-<img src="https://img.shields.io/badge/GITHUB-VOXX7CODEHUB--OSS-020617?style=for-the-badge&logo=github&logoColor=00D4FF"/>
-</a>
-
-<a href="https://github.com/voxx7codehub-oss?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-020617?style=for-the-badge&logo=vercel&logoColor=00D4FF"/>
-</a>
-
-<br/><br/>
-
-**WEB DEVELOPER** · **AI ENTHUSIAST** · **DIGITAL BUILDER**
-
-*Think beyond limits. Build beyond expectations.*
-
-</div>
-
----
-
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
-
-<h2 align="center">◈ ABOUT ME</h2>
-
-```yaml
-name: Voxxy
-role: Web Developer & AI Enthusiast
-
-interests:
-  - Modern Web Development
-  - TypeScript & JavaScript
-  - AI-Powered Applications
-  - Full-Stack Development
-  - Creative Digital Experiences
-
-mindset: Learn by building
-mission: Turn ideas into useful digital products
-```
-
-- Building web applications, validation tools, and ticket management systems.
-- Exploring AI-powered applications and modern web technologies.
-- Focused on clean UI design and practical solutions.
-- Always learning, experimenting, and improving.
-
----
-
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-
-<h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,react,tailwind,git,github,vercel&theme=dark&perline=5" width="90%" alt="Technology stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-020617?style=flat-square&logo=googlechrome&logoColor=00D4FF"/>
-<img src="https://img.shields.io/badge/AI_EXPLORATION-020617?style=flat-square&logo=openai&logoColor=00D4FF"/>
-<img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-020617?style=flat-square&logo=github&logoColor=00D4FF"/>
-
-</div>
-
----
-
-<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
-
-<h2 align="center">◈ FEATURED PROJECTS</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>◈ Validate</h3>
-
-AI-powered validation application.
-
-**Technologies:** TypeScript · Web Development
-
-<a href="https://github.com/voxx7codehub-oss/validate">VIEW REPOSITORY ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>◈ Validate 01</h3>
-
-Validation experiments and development.
-
-**Technologies:** TypeScript · Experimentation
-
-<a href="https://github.com/voxx7codehub-oss/validate-01">VIEW REPOSITORY ↗</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>◈ Voxxyverze TicketHub</h3>
-
-Ticket management website project.
-
-**Technologies:** HTML · Web Development
-
-<a href="https://github.com/voxx7codehub-oss/VOXXYVERZE-TICKETHUB">VIEW REPOSITORY ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>◈ Complaint System</h3>
-
-Digital complaint and awareness platform.
-
-**Technologies:** TypeScript · Web Application
-
-<a href="https://github.com/voxx7codehub-oss/complaint">VIEW REPOSITORY ↗</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- ═══════════════ GITHUB STATISTICS ═══════════════ -->
-
-<h2 align="center">◈ GITHUB PERFORMANCE</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=voxx7codehub-oss&show_icons=true&hide_border=true&bg_color=020617&title_color=00D4FF&icon_color=00D4FF&text_color=E2E8F0" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voxx7codehub-oss&layout=compact&hide_border=true&bg_color=020617&title_color=00D4FF&text_color=E2E8F0" alt="Top languages"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=voxx7codehub-oss&theme=transparent&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=94A3B8" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=voxx7codehub-oss&bg_color=020617&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=voxx7codehub-oss&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
-
-</div>
-
----
-
-<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
-
-<h2 align="center">◈ CONTRIBUTION MATRIX</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/voxx7codehub-oss/voxx7codehub-oss/output/github-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
-
-</div>
-
----
-
-<!-- ═══════════════ CONNECT ═══════════════ -->
-
-<h2 align="center">◈ LET'S CONNECT</h2>
-
-<div align="center">
-
-Interested in collaboration, feedback, or building something useful together?
-
-<br/><br/>
-
-<a href="https://github.com/voxx7codehub-oss">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=00D4FF"/>
-</a>
-
-<a href="https://github.com/voxx7codehub-oss?tab=repositories">
-<img src="https://img.shields.io/badge/MY_PROJECTS-020617?style=for-the-badge&logo=github&logoColor=00D4FF"/>
-</a>
-
-<br/><br/>
-
-<blockquote>
-<strong>"The best way to predict the future is to build it."</strong>
-</blockquote>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=550&lines=IDEATE.+DEVELOP.+TEST.+IMPROVE.;KEEP+BUILDING.;KEEP+INNOVATING.;THE+FUTURE+IS+YOURS."
-alt="Animated closing message"/>
-
-<br/><br/>
-
-</div>
-
-<!-- ═══════════════ ANIMATED FOOTER ═══════════════ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:00D4FF,50:082F49,100:020617&section=footer&animation=fadeIn" width="100%" alt="VOXXY footer"/>
-
-**VOXXY** · DESIGNED WITH CODE · POWERED BY CURIOSITY
-
-<sub>BUILDING TODAY. INNOVATING TOMORROW.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=650&lines=WEB+DEVELOPER;AI+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE" alt="Animated introduction"/>
 
 </div>
